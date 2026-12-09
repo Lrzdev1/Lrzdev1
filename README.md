@@ -9,7 +9,7 @@
 ## About Me
 
 - **4+ years** developing on **Roblox** — focused on gameplay architecture, combat & parry systems, networking, and performance.
-- Currently building **open-source developer tools** to help other Roblox devs debug, balance, and ship better experiences without expensive infrastructure.
+- This account was created specifically to **publish and maintain open-source tools** built to help other Roblox developers debug, balance, and ship better experiences without expensive infrastructure.
 - Experienced across **systems & native languages** (`C#`, `C++`, `C`), **Roblox scripting** (`Luau`, `Lua`), and **modern web frameworks** (`Angular`, `Zone.js`, `React`, `TypeScript`).
 
 ## Tech Stack
